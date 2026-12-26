@@ -1,0 +1,32 @@
+# Secrets / local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated audio, benchmark outputs and downloaded model weights
+outputs/
+model/
+model_onnx/
+*.wav
+*.npy
+*.pth
+*.pt
+*.onnx
+*.onnx.data
+*.safetensors
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

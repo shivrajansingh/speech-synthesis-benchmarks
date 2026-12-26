@@ -1,0 +1,15 @@
+# PyTorch / Transformers path used by the scripts in this repository.
+# Python 3.11+ recommended (3.12 tested). CPU works; a CUDA GPU is optional.
+# For a CUDA build, install the torch/torchaudio wheels that match your driver
+# from the PyTorch index first, then install the rest of this file.
+# torch 2.16 removed torch.jit.script, which Audio8's codec module uses; keep <2.16.
+torch>=2.5.0,<2.16
+torchaudio>=2.5.0
+# transformers 5.x can emit all-zero codes with Audio8 TTS 0.1B; keep <5.
+transformers>=4.57.0,<5
+soundfile>=0.12
+safetensors>=0.4
+huggingface_hub[cli]>=0.26
+httpx>=0.24
+numpy>=1.26
+python-dotenv>=1.0

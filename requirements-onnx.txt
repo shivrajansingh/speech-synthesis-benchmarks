@@ -1,0 +1,10 @@
+# Optional: client-side packages for the upstream ONNX INT8 CPU runtime
+# (Edge0/audio8-TTS-0.1B-ONNX-INT8, formerly Audio8/audio8-TTS-0.1B-ONNX-INT8).
+# This repository does not ship ONNX scripts: the runtime lives in the upstream
+# Edge0-AI/Audio8_TTS repository (onnx_runtime_0_1b_int8/) and creates its own
+# virtualenv via setup.ps1 / setup.sh. See RESEARCH.md, section 3B.
+onnxruntime>=1.22,<1.24
+soundfile>=0.12
+numpy>=1.24,<3
+huggingface_hub[cli]>=0.26
+python-dotenv>=1.0
